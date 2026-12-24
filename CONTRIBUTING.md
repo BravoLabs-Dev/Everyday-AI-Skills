@@ -75,7 +75,7 @@ Every change to a skill's behavior needs a test.
 - [ ] Arabic and English were both checked.
 - [ ] No dependencies, API keys, or code were added to a skill.
 - [ ] `CHANGELOG.md` has an entry under **Unreleased**.
-- [ ] If a skill changed, the ZIPs were rebuilt with `bash scripts/build-zips.sh` and `dist/` is committed.
+- [ ] If a skill changed, the ZIPs were rebuilt with `bash scripts/build-zips.sh` and the generated ZIPs and checksums are verified; attach them to the release rather than committing `dist/`.
 - [ ] Any test results in the description come from tests you ran.
 
 ## Commit messages

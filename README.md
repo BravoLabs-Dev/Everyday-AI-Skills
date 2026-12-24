@@ -34,7 +34,7 @@ What has and has not been verified. Details are in the [audit report](docs/AUDIT
 
 ## Installation
 
-Download a skill ZIP from the [latest release](https://github.com/BravoLabs-Dev/Everyday-AI-Skills/releases/latest) (or from [`dist/`](dist)), or copy a folder from [`skills/`](skills). Each ZIP contains one folder named after the skill. To work from source:
+Download a skill ZIP from the [latest release](https://github.com/BravoLabs-Dev/Everyday-AI-Skills/releases/latest) (once published), or copy a folder from [`skills/`](skills). Each ZIP contains one folder named after the skill. To work from source:
 
 ```bash
 git clone https://github.com/BravoLabs-Dev/Everyday-AI-Skills.git
@@ -63,7 +63,7 @@ mkdir -p .claude/skills
 cp -r skills/translator .claude/skills/
 ```
 
-Or unzip: `unzip dist/translator.zip -d ~/.claude/skills/`
+Or unzip the downloaded release asset: `unzip translator.zip -d ~/.claude/skills/` (run from the download folder).
 
 ### Codex
 
@@ -152,7 +152,7 @@ Everyday-AI-Skills/
 │   ├── text-enhancer/   SKILL.md · examples.md · tests.md
 │   ├── translator/      SKILL.md · examples.md · tests.md
 │   └── summarizer/      SKILL.md · examples.md · tests.md
-├── dist/                one ZIP per skill + SHA256SUMS
+├── dist/                generated locally by the build script (not tracked)
 ├── scripts/             validate.sh · build-zips.sh
 ├── docs/                AUDIT-REPORT.md · RELEASE_NOTES_v1.0.0.md
 ├── tests/               TESTING.md · results-template.md · results/
@@ -166,7 +166,7 @@ Everyday-AI-Skills/
 bash scripts/build-zips.sh
 ```
 
-This validates the skills, creates `dist/<skill>.zip` for each one, and writes `dist/SHA256SUMS`. Verify a download with `sha256sum -c SHA256SUMS` inside the folder containing the ZIPs.
+The ZIPs are distributed through GitHub Releases, not committed to the repository. This validates the skills, creates `dist/<skill>.zip` for each one, and writes `dist/SHA256SUMS`. Verify a download with `sha256sum -c SHA256SUMS` inside the folder containing the ZIPs.
 
 ## Limitations
 

@@ -35,7 +35,7 @@
 
 ## التثبيت
 
-حمّل ملف ZIP من [أحدث إصدار](https://github.com/BravoLabs-Dev/Everyday-AI-Skills/releases/latest) (أو من المجلد [`dist/`](dist))، أو انسخ مجلداً من [`skills/`](skills). يحتوي كل ملف ZIP على مجلد واحد باسم المهارة.
+حمّل ملف ZIP من [أحدث إصدار](https://github.com/BravoLabs-Dev/Everyday-AI-Skills/releases/latest) (بعد نشره)، أو انسخ مجلداً من [`skills/`](skills). يحتوي كل ملف ZIP على مجلد واحد باسم المهارة. تُنشر الحزم في GitHub Releases، ويمكن بناؤها محلياً بالأمر `bash scripts/build-zips.sh` لإنشاء مجلد `dist/` غير المتتبع في Git.
 
 ### Claude (تطبيق Claude.ai)
 
