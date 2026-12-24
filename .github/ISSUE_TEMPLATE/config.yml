@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/BravoLabs-Dev/Everyday-AI-Skills/security/advisories/new
+    about: Use this for prompt-injection bypasses, data leaks, or unsafe behavior. Please do not post exploit text in a public issue.
